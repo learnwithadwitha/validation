@@ -23,11 +23,5 @@ if choice=="VIEW":
 conn=sqlite3.connect("user.dp",check_same_thread=False)
 cursor.execute("""CREATE TABLE IF NOT EXISTS user(name text,password text)""")
 conn.commit()
-if choice =="REGESTER":
-      name=st.text_input("name")
-      password=st.text_input("password",type="paassword")
-      if st.button("register"):
-        cursor.execute("""INSERT INTO user(name text,password text) VALUES(?,?)""",(name,password))
-        conn.commit()
-        st.success("REGISTERED SUCESSFULLY")
+
   
