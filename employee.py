@@ -24,4 +24,3 @@ conn=sqlite3.connect("user.dp",check_same_thread=False)
 cursor.execute("""CREATE TABLE IF NOT EXISTS user(name text,password text)""")
 conn.commit()
 
-  
